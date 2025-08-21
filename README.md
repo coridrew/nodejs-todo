@@ -1,6 +1,6 @@
 ##Todo App (MIT License)
 
-Simple redis backed todo app.
+Simple redis backed todo app.d
 
 ##Install Node and Redis
 
