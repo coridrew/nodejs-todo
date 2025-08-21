@@ -140,3 +140,5 @@ And your app should be up on Heroku.
 
 ##Signing up, and deploying to Azure
 Azure does not offer a PaaS offering for NodeJS + Redis at this time
+
+new_line
