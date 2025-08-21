@@ -7,7 +7,7 @@ for(var key in jasmine) {
 var isVerbose = true;
 var showColors = true;
 
-process.argv.forEach(function(arg){
+process.argv.forEach(function(arg){f
     switch(arg) {
           case '--color': showColors = true; break;
           case '--noColor': showColors = false; break;
